@@ -1,0 +1,38 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "a2a-sdk>=1.4.1",
+    "beautifulsoup4>=4.15.0",
+    "ddgs>=9.16.1",
+    "dotenv>=0.9.9",
+    "duckduckgo-search>=8.1.1",
+    "faiss-cpu>=1.16.1",
+    "fastapi>=0.168.1",
+    "feedparser>=6.0.14",
+    "geopy>=2.5.0",
+    "grandalf>=0.8",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.1",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "langchain[openai]>=1.5.2",
+    "langgraph>=1.2.25",
+    "node>=2.2.0",
+    "numpy>=2.5.5",
+    "openai>=3.65.0",
+    "openai-agents>=0.26.2",
+    "py3langid>=0.4.0",
+    "trafilatura>=2.4.0",
+    "unstructured>=0.27.39",
+]
+
+[project.scripts]
+ai-agent = "ai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
