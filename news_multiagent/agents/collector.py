@@ -16,7 +16,7 @@ GOOGLE_NEWS_BASE_URL = "https://news.google.com"
 GOOGLE_NEWS_API_URL = f"{GOOGLE_NEWS_BASE_URL}/_/DotsSplashUi/data/batchexecute"
 KOREA_PARAMS = "&hl=ko&gl=KR&ceid=KR:ko"
 
-class RSSCollector:
+class RSSCollectorAgent:
     """RSS 피드 수집기 클래스"""
 
     def __init__(self):
